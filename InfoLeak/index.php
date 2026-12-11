@@ -25,7 +25,7 @@ if (isset($_POST['search'])){//check if the POST request has been received
 	$result = $db->query($sql);
 
     //display results in-band
-    echo "<center><table>";
+    echo "<center><table><tr><td>Product</td><td>Stock</td></tr>";
     foreach ($result as $row) {
         echo "<tr>" . "<td>" . $row[0] . "</td><td>" . $row[1] . "</td></tr>";
     }

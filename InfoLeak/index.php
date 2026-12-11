@@ -3,11 +3,11 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>InfoLeak</title>
+	<title>Warehouse</title>
 	<link rel="stylesheet" href="forms.css">
 </head>
 <body>
-<h2 title="Page Title">InfoLeak</h2>
+<h2 title="Page Title">Warehouse</h2>
 <form action=index.php method="POST">
 <label>Look up a product:</label><br>
 <input type=text name=search><br>

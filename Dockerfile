@@ -38,7 +38,6 @@ FROM php:8.5-apache
 # https://github.com/docker-library/docs/tree/master/php#configuration
 RUN mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini"
 RUN docker-php-ext-install pdo pdo_mysql
-RUN docker-php-ext-install exif
 # Copy app files from the app directory.
 COPY ./InfoLeak /var/www/html
 RUN chown -R www-data:www-data /var/www/html/
